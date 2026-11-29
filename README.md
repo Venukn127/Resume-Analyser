@@ -1,5 +1,4 @@
-# Resume-Analyser
-Resume analyser built with Streamlit that compares a resume against a job description, scores the match, and shows matched and missing skills with tips for improvement.
+
 # Resume Analyser
 
 A Streamlit web app that compares a resume against a job description and shows how closely they match. It scores the alignment, lists matched and missing skills, and suggests improvements.
